@@ -1,0 +1,46 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Caches
+*.sqlite3
+*.db
+*.sqlite3-journal
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+media/
+staticfiles/
+
+# Pytest cache
+.pytest_cache/
+
+# IDEs and editors:
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# MacOS
+.DS_Store
+
+# Coverage reports
+htmlcov/
+.coverage
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+
+# Python environment variables
+.env
